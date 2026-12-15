@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 user_input = int(input("Enter the First Number."))
 user_input_1 = int(input("Enter the Second Number."))
 
